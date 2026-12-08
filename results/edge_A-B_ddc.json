@@ -1,0 +1,15 @@
+{
+  "task": "A-B",
+  "method": "ddc",
+  "params": 51155,
+  "macs": 1458560,
+  "size_pt_mb": 0.21226978302001953,
+  "size_onnx_fp32_mb": 0.19889163970947266,
+  "size_onnx_int8_mb": 0.07047176361083984,
+  "acc_pytorch_fp32": 0.7788888812065125,
+  "acc_onnx_fp32": 0.7788888888888889,
+  "acc_onnx_int8": 0.78,
+  "latency_fp32_ms": 0.06336692333510048,
+  "latency_int8_ms": 0.03334241999861357,
+  "signal_window_ms": 64.0
+}
